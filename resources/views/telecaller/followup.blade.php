@@ -1,7 +1,5 @@
 @extends('telecaller.layout.app')
-
 @section('content')
-
 <main class="flex-1 overflow-y-auto p-6 bg-dark-50 page-content">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Page Header -->
@@ -9,7 +7,6 @@
             <h2 class="text-2xl font-bold text-dark-800">Followups</h2>
             <p class="text-dark-600 mt-1">Manage your follow-up activities</p>
         </div>
-
         <!-- Followups Table -->
         <div class="bg-white rounded-xl shadow-soft overflow-hidden">
             <div class="overflow-x-auto">
@@ -59,5 +56,4 @@
         </div>
     </div>
 </main>
-
 @endsection

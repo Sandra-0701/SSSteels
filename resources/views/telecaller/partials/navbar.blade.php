@@ -1,4 +1,4 @@
-<header class="bg-white shadow-soft">
+<header class="bg-white shadow-medium z-10">
     <div class="flex items-center justify-between px-6 py-3">
         <div class="flex items-center">
             <button class="text-dark-500 mr-4 focus:outline-none lg:hidden">

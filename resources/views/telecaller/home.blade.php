@@ -32,7 +32,7 @@
                                 </div>
                                 <div class="ml-4">
                                     <h3 class="text-lg font-semibold text-dark-700">Converted Leads</h3>
-                                    <p class="text-3xl font-bold text-dark-900 mt-1">600</p>
+                                    <p class="text-3xl font-bold text-dark-900 mt-1">300</p>
                                 </div>
                             </div>
                         </div>
